@@ -1,0 +1,8 @@
+apiUrl: /api/parcel/untreatedparcels
+splitApiUrl: /api/request-split-parcel
+missingApiUrl: /api/request-parcel-missing
+warehouseCode: DEP-Q30
+parcelStatus: DEBPREPA
+environment: UAT
+tokenSession: batatas
+senderCode: LEQUAI30

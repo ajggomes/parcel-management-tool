@@ -1,0 +1,53 @@
+.container {
+  background: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  padding: 16px;
+  overflow: hidden;
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: var(--font-size-large);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  max-height: calc(100vh - 240px);
+  overflow-y: auto;
+}
+
+.row {
+  cursor: grab;
+  user-select: none;
+  transition: background-color 0.1s ease;
+}
+
+.row:hover:not(.locked) {
+  background: var(--color-surface-hover);
+}
+
+.locked {
+  background: var(--color-locked);
+  opacity: 0.7;
+  cursor: default;
+  pointer-events: none;
+}
+
+.selected {
+  background: var(--color-selected) !important;
+}
+
+.dragging {
+  opacity: 0.4;
+}
+
+.remaining {
+  font-weight: 700;
+  color: var(--color-danger);
+}
+
+.distributed {
+  font-weight: 700;
+  color: var(--color-success);
+}

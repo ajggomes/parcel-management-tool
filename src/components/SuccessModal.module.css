@@ -1,0 +1,68 @@
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: var(--color-card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-lg);
+  padding: 40px;
+  width: 100%;
+  max-width: 440px;
+  margin: 16px;
+  text-align: center;
+  animation: modalIn 0.2s ease;
+}
+
+.checkmark {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  background: var(--color-success);
+  color: white;
+  font-size: 36px;
+  line-height: 64px;
+  border-radius: 50%;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 22px;
+  color: var(--color-success);
+}
+
+.text {
+  margin: 0 0 8px;
+  color: var(--color-text-muted);
+}
+
+.okBtn {
+  width: 100%;
+  min-height: 52px;
+  background: var(--color-success);
+  color: white;
+  font-size: var(--font-size-large);
+  margin-top: 8px;
+}
+
+.okBtn:hover {
+  background: var(--color-success-hover);
+}

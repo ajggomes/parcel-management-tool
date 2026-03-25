@@ -1,0 +1,114 @@
+.card {
+  background: var(--color-card-bg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:not(.dropHover):hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.dropHover {
+  border-color: var(--color-primary);
+  background: var(--color-drop-hover);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: var(--font-size-large);
+}
+
+.lineCount {
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+}
+
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--color-text-muted);
+  font-style: italic;
+  border: 2px dashed var(--color-border);
+  border-radius: var(--border-radius);
+}
+
+.table {
+  width: 100%;
+  font-size: var(--font-size-small);
+}
+
+.table th,
+.table td {
+  padding: 6px 8px;
+}
+
+.destRow {
+  cursor: grab;
+  user-select: none;
+}
+
+.destRow:hover {
+  background: var(--color-surface-hover);
+}
+
+.dragging {
+  opacity: 0.4;
+}
+
+.descCell {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qtyCell {
+  cursor: pointer;
+  min-width: 60px;
+}
+
+.qtyValue {
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--color-surface-hover);
+}
+
+.qtyInput {
+  width: 60px;
+  min-height: 32px;
+  padding: 2px 6px;
+  font-size: var(--font-size-small);
+  border: 2px solid var(--color-primary);
+  border-radius: 4px;
+}
+
+.lineNumCell {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+  white-space: nowrap;
+}
+
+.removeBtnCell {
+  text-align: right;
+}
+
+.removeBtn {
+  min-height: 32px;
+  padding: 4px 10px;
+  font-size: var(--font-size-small);
+  background: var(--color-danger);
+  color: white;
+}
+
+.removeBtn:hover:not(:disabled) {
+  background: var(--color-danger-hover);
+}

@@ -1,0 +1,96 @@
+.bar {
+  position: sticky;
+  bottom: 0;
+  background: var(--color-card-bg);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.08);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 10;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: var(--font-size-small);
+  flex-shrink: 0;
+}
+
+.stat {
+  white-space: nowrap;
+}
+
+.divider {
+  color: var(--color-border);
+}
+
+.progressContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 100px;
+}
+
+.progressTrack {
+  flex: 1;
+  height: 8px;
+  background: var(--color-progress-track);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(to right, var(--color-success), #22c55e);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progressLabel {
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  min-width: 36px;
+  text-align: right;
+}
+
+.concludeBtn {
+  min-height: 48px;
+  padding: 10px 32px;
+  background: var(--color-success);
+  color: white;
+  font-size: var(--font-size-base);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.concludeBtn:hover:not(:disabled) {
+  background: var(--color-success-hover);
+}
+
+.submitting {
+  opacity: 0.85;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .bar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .concludeBtn {
+    width: 100%;
+  }
+}
